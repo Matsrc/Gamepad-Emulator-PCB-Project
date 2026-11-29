@@ -100,4 +100,4 @@ https://github.com/user-attachments/assets/933d48a6-9f9e-4cf6-bf88-f7e6a5685821
 
 ---
 
-Utviklet som et gruppeprosjekt ved OsloMet. Den digitale utledningen er en etterfølgende faglig gjennomgang, digitalisert med AI-assistanse.
+Utviklet som et gruppeprosjekt ved OsloMet. 
